@@ -6,7 +6,7 @@ Place the calling root beside this module, configure AzureRM there and replace t
 
 ```hcl
 module "log_analytics_workspace" {
-  source              = "../tf-module-azurerm-log-analytics-workspace"
+  source              = "../terraform-azurerm-log-analytics-workspace"
   workload            = "orders"
   environment         = "dev"
   resource_group_name = "rg-orders-dev-eus-01"
@@ -65,8 +65,8 @@ Run `make docs` after changing the interface. Run `make check` for formatting, v
 
 | Name | Source | Version |
 | ---- | ------ | ------- |
-| <a name="module_monitor_metric_alert"></a> [monitor\_metric\_alert](#module\_monitor\_metric\_alert) | git::https://github.com/michaelbrister/tf-module-azurerm-monitor-metric-alert.git | v0.1.0 |
-| <a name="module_query_alert"></a> [query\_alert](#module\_query\_alert) | git::https://github.com/michaelbrister/tf-module-azurerm-monitor-scheduled-query-rule.git | v0.1.0 |
+| <a name="module_monitor_metric_alert"></a> [monitor\_metric\_alert](#module\_monitor\_metric\_alert) | git::https://github.com/michaelbrister/terraform-azurerm-monitor-metric-alert.git | v0.1.0 |
+| <a name="module_query_alert"></a> [query\_alert](#module\_query\_alert) | git::https://github.com/michaelbrister/terraform-azurerm-monitor-scheduled-query-rule.git | v0.1.0 |
 
 ## Resources
 

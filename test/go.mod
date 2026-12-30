@@ -1,4 +1,4 @@
-module github.com/michaelbrister/tf-module-azurerm-log-analytics-workspace/test
+module github.com/michaelbrister/terraform-azurerm-log-analytics-workspace/test
 
 go 1.26.0
 

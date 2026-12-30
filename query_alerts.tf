@@ -1,5 +1,5 @@
 module "query_alert" {
-  source                = "git::https://github.com/michaelbrister/tf-module-azurerm-monitor-scheduled-query-rule.git?ref=v0.1.0"
+  source                = "git::https://github.com/michaelbrister/terraform-azurerm-monitor-scheduled-query-rule.git?ref=v0.1.0"
   for_each              = var.monitoring.enabled ? var.monitoring.query_alerts : {}
   workload              = var.workload
   environment           = var.environment
